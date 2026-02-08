@@ -114,5 +114,6 @@ namespace CaloriesTracker.Controller
                 .ToListAsync();
             return Ok(entries);
         }
+
     }
 }
