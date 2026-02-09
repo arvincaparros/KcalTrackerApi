@@ -21,26 +21,32 @@ namespace CaloriesTracker.Controller
             _context = context;
         }
 
-        [HttpGet]
+        //[HttpGet]
+        //public async Task<IActionResult> GetEntries()
+        //{
+        //    var entries = await _context.FoodEntries
+        //        .ToListAsync();
+        //    return Ok(entries);
+        //}
+
+        [Authorize]
+        [HttpGet("history")]
         public async Task<IActionResult> GetEntries()
         {
-            var entries = await _context.FoodEntries
-                .ToListAsync();
-            return Ok(entries);
-        }
+            var userId = int.Parse(
+                User.FindFirstValue(ClaimTypes.NameIdentifier)
+            );
 
-        [HttpGet("{userId}")]
-        public async Task<IActionResult> GetEntries(int userId)
-        {
             var entries = await _context.FoodEntries
                 .Where(f => f.UserId == userId)
                 .ToListAsync();
+
             return Ok(entries);
         }
- 
+
 
         [Authorize]
-        [HttpPost]
+        [HttpPost("AddEntry")]
         public async Task<IActionResult> AddEntry([FromBody] FoodEntryDto dto)
         {
             var userId = int.Parse(
@@ -94,5 +100,23 @@ namespace CaloriesTracker.Controller
             return Ok();
         }
 
+
+        [Authorize]
+        [HttpGet("today-total")]
+        public async Task<IActionResult> GetTodayTotal()
+        {
+            var userId = int.Parse(
+                User.FindFirstValue(ClaimTypes.NameIdentifier)
+                ?? User.FindFirstValue(JwtRegisteredClaimNames.Sub)
+            );
+
+            var today = DateTime.UtcNow.Date;
+
+            var totalCalories = await _context.FoodEntries
+                .Where(f => f.UserId == userId && f.Date.Date == today)
+                .SumAsync(f => f.Calories);
+
+            return Ok(totalCalories);
+        }
     }
 }

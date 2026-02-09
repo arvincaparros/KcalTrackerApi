@@ -1,32 +1,6 @@
 [
   {
     "ContainingType": "CaloriesTracker.Controller.FoodEntriesController",
-    "Method": "GetEntries",
-    "RelativePath": "api/FoodEntries",
-    "HttpMethod": "GET",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "CaloriesTracker.Controller.FoodEntriesController",
-    "Method": "AddEntry",
-    "RelativePath": "api/FoodEntries",
-    "HttpMethod": "POST",
-    "IsController": true,
-    "Order": 0,
-    "Parameters": [
-      {
-        "Name": "dto",
-        "Type": "CaloriesTracker.Dto.FoodEntryDto",
-        "IsRequired": true
-      }
-    ],
-    "ReturnTypes": []
-  },
-  {
-    "ContainingType": "CaloriesTracker.Controller.FoodEntriesController",
     "Method": "UpdateEntry",
     "RelativePath": "api/FoodEntries/{id}",
     "HttpMethod": "PUT",
@@ -64,18 +38,38 @@
   },
   {
     "ContainingType": "CaloriesTracker.Controller.FoodEntriesController",
-    "Method": "GetEntries",
-    "RelativePath": "api/FoodEntries/{userId}",
-    "HttpMethod": "GET",
+    "Method": "AddEntry",
+    "RelativePath": "api/FoodEntries/AddEntry",
+    "HttpMethod": "POST",
     "IsController": true,
     "Order": 0,
     "Parameters": [
       {
-        "Name": "userId",
-        "Type": "System.Int32",
+        "Name": "dto",
+        "Type": "CaloriesTracker.Dto.FoodEntryDto",
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CaloriesTracker.Controller.FoodEntriesController",
+    "Method": "GetEntries",
+    "RelativePath": "api/FoodEntries/history",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CaloriesTracker.Controller.FoodEntriesController",
+    "Method": "GetTodayTotal",
+    "RelativePath": "api/FoodEntries/today-total",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {

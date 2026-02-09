@@ -5,7 +5,7 @@
     "version": "v1"
   },
   "paths": {
-    "/api/FoodEntries": {
+    "/api/FoodEntries/history": {
       "get": {
         "tags": [
           "FoodEntries"
@@ -15,7 +15,9 @@
             "description": "OK"
           }
         }
-      },
+      }
+    },
+    "/api/FoodEntries/AddEntry": {
       "post": {
         "tags": [
           "FoodEntries"
@@ -39,29 +41,6 @@
             }
           }
         },
-        "responses": {
-          "200": {
-            "description": "OK"
-          }
-        }
-      }
-    },
-    "/api/FoodEntries/{userId}": {
-      "get": {
-        "tags": [
-          "FoodEntries"
-        ],
-        "parameters": [
-          {
-            "name": "userId",
-            "in": "path",
-            "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
         "responses": {
           "200": {
             "description": "OK"
@@ -124,6 +103,18 @@
               "format": "int32"
             }
           }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/FoodEntries/today-total": {
+      "get": {
+        "tags": [
+          "FoodEntries"
         ],
         "responses": {
           "200": {

@@ -4238,23 +4238,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Arvin\\.nuget\\packages\\": {},
+    "C:\\Users\\caparrar\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\CaloriesTracker.csproj",
+      "projectUniqueName": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\CaloriesTracker.csproj",
       "projectName": "CaloriesTracker",
-      "projectPath": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\CaloriesTracker.csproj",
-      "packagesPath": "C:\\Users\\Arvin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\obj\\",
+      "projectPath": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\CaloriesTracker.csproj",
+      "packagesPath": "C:\\Users\\caparrar\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Arvin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\caparrar\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -4281,7 +4281,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "9.0.100"
     },
     "frameworks": {
       "net8.0": {
@@ -4333,7 +4333,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

@@ -1,18 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\",
+  "WorkspaceRootPath": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|c:\\users\\arvin\\documents\\kcaltrackerapi\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|c:\\users\\caparrar\\documents\\kcaltrackerapi\\controller\\foodentriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|solutionrelative:controller\\foodentriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|c:\\users\\caparrar\\documents\\kcaltrackerapi\\controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|solutionrelative:controller\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|c:\\users\\arvin\\documents\\kcaltrackerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|c:\\users\\caparrar\\documents\\kcaltrackerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|c:\\users\\arvin\\documents\\kcaltrackerapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|c:\\users\\caparrar\\documents\\kcaltrackerapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D431417F-4A2B-4F1B-B08C-8F77FA904C1A}|CaloriesTracker.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,38 +31,50 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "FoodEntriesController.cs",
+              "DocumentMoniker": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\Controller\\FoodEntriesController.cs",
+              "RelativeDocumentMoniker": "Controller\\FoodEntriesController.cs",
+              "ToolTip": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\Controller\\FoodEntriesController.cs",
+              "RelativeToolTip": "Controller\\FoodEntriesController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T06:55:31.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "UserController.cs",
-              "DocumentMoniker": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\Controller\\UserController.cs",
+              "DocumentMoniker": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\Controller\\UserController.cs",
               "RelativeDocumentMoniker": "Controller\\UserController.cs",
-              "ToolTip": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\Controller\\UserController.cs",
+              "ToolTip": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\Controller\\UserController.cs",
               "RelativeToolTip": "Controller\\UserController.cs",
-              "ViewState": "AgIAAFIAAAAAAAAAAAAkwGcAAAA9AAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-08T12:08:19.001Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\Program.cs",
+              "ToolTip": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAE8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T08:08:56.964Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T08:08:56.964Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\appsettings.json",
               "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "C:\\Users\\Arvin\\Documents\\KcalTrackerApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\appsettings.json",
               "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-02-08T07:40:07.371Z",
               "EditorCaption": ""
