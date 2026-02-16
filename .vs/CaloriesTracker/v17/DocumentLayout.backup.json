@@ -36,7 +36,7 @@
               "RelativeDocumentMoniker": "Controller\\FoodEntriesController.cs",
               "ToolTip": "C:\\Users\\caparrar\\Documents\\KcalTrackerApi\\Controller\\FoodEntriesController.cs",
               "RelativeToolTip": "Controller\\FoodEntriesController.cs",
-              "ViewState": "AgIAAE0AAAAAAAAAAAAIwGcAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAIwFkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-09T06:55:31.621Z",
               "EditorCaption": ""
@@ -51,8 +51,7 @@
               "RelativeToolTip": "Controller\\UserController.cs",
               "ViewState": "AgIAAAwAAAAAAAAAAAAAADgAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-08T12:08:19.001Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T12:08:19.001Z"
             },
             {
               "$type": "Document",
@@ -76,8 +75,7 @@
               "RelativeToolTip": "appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-08T07:40:07.371Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T07:40:07.371Z"
             }
           ]
         }

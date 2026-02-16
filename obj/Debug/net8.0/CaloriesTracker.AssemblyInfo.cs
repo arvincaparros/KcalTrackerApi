@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CaloriesTracker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+46bceac73bdf6e72b96ae2026d1e8fd943c40fa4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0e1c896a212968c30189d650697cdd9618bf24a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("CaloriesTracker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CaloriesTracker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

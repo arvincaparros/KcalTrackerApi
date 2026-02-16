@@ -46,6 +46,27 @@ namespace CaloriesTracker.Controller
 
 
         [Authorize]
+        [HttpGet("GetByFoodEntryDate")]
+        public async Task<IActionResult> GetByFoodEntryDate([FromQuery] DateTime date)
+        {
+            var userIdClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+
+            if (string.IsNullOrEmpty(userIdClaim))
+                return Unauthorized();
+
+            if (!int.TryParse(userIdClaim, out int userId))
+                return Unauthorized();
+
+            var entries = await _context.FoodEntries
+                .Where(e => e.UserId == userId && e.Date.Date == date.Date)
+                .OrderByDescending(e => e.Date)
+                .ToListAsync();
+
+            return Ok(entries);
+        }
+
+
+        [Authorize]
         [HttpPost("AddEntry")]
         public async Task<IActionResult> AddEntry([FromBody] FoodEntryDto dto)
         {
@@ -87,6 +108,7 @@ namespace CaloriesTracker.Controller
             await _context.SaveChangesAsync();
             return Ok(entry);
         }
+
 
 
         [HttpDelete("{id}")]

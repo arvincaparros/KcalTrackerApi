@@ -54,6 +54,22 @@
   },
   {
     "ContainingType": "CaloriesTracker.Controller.FoodEntriesController",
+    "Method": "GetByFoodEntryDate",
+    "RelativePath": "api/FoodEntries/GetByFoodEntryDate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "date",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "CaloriesTracker.Controller.FoodEntriesController",
     "Method": "GetEntries",
     "RelativePath": "api/FoodEntries/history",
     "HttpMethod": "GET",
